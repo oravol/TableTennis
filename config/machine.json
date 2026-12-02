@@ -1,0 +1,78 @@
+{
+  "_note": "Pin numaralari BCM. Mekanik degerler (adim/derece, aci sinirlari, spinup) taslaktir; olcup guncelle.",
+  "esc": {
+    "top": {
+      "pin": 18
+    },
+    "bottom": {
+      "pin": 19
+    },
+    "min_us": 1000,
+    "max_us": 2000,
+    "arm_seconds": 3.0
+  },
+  "steppers": {
+    "pan": {
+      "step": 5,
+      "dir": 6,
+      "enable": 26,
+      "invert_dir": false
+    },
+    "tilt": {
+      "step": 23,
+      "dir": 24,
+      "enable": 25,
+      "invert_dir": false
+    }
+  },
+  "pan": {
+    "steps_per_degree": 44.44,
+    "steps_per_sec": 1500,
+    "min_deg": -30.0,
+    "max_deg": 30.0
+  },
+  "tilt": {
+    "steps_per_degree": 44.44,
+    "steps_per_sec": 1000,
+    "min_deg": -10.0,
+    "max_deg": 25.0
+  },
+  "wheels": {
+    "max_spin_ratio": 0.6,
+    "spinup_seconds": 1.5,
+    "settle_threshold": 0.05
+  },
+  "ball_sensor": {
+    "enabled": false,
+    "pin": 17,
+    "active_low": true,
+    "glitch_us": 2000,
+    "sim_period": 1.5
+  },
+  "safety": {
+    "stop_on_disconnect": true,
+    "min_shot_interval": 0.5
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5555
+  },
+  "defaults": {
+    "mode": "flat",
+    "speed": 50,
+    "spin": 50,
+    "shot_interval": 2.0,
+    "pan_center": 0.0,
+    "pan_spread": 0.0,
+    "pan_placement": "fixed",
+    "tilt_center": 0.0,
+    "tilt_spread": 0.0,
+    "tilt_placement": "fixed",
+    "mix": [
+      "flat",
+      "topspin",
+      "backspin"
+    ],
+    "speed_jitter": 0
+  }
+}

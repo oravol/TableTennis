@@ -1,0 +1,3 @@
+# Raspberry Pi uzerinde apt ile kurulmasi onerilir:
+#   sudo apt install pigpio python3-pigpio
+pigpio
