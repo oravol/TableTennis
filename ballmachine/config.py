@@ -9,4 +9,11 @@ DEFAULT_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)),
 def load_config(path=None):
     with open(path or DEFAULT_PATH, "r", encoding="utf-8") as f:
         cfg = json.load(f)
-    return {k: v for k, v in cfg.items() if not k.startswith("_")}
+    return _strip(cfg)
+
+
+def _strip(obj):
+    """'_' ile baslayan aciklama anahtarlarini atar."""
+    if isinstance(obj, dict):
+        return {k: _strip(v) for k, v in obj.items() if not k.startswith("_")}
+    return obj

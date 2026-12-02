@@ -179,6 +179,8 @@ class BallMachine(object):
     def _apply_wheels(self, shot, first):
         w = self.cfg["wheels"]
         top, bottom = wheel_speeds(shot.speed, shot.spin, w["max_spin_ratio"])
+        limit = w.get("max_throttle", 1.0)   # guvenlik: baski teker devir siniri
+        top, bottom = top * limit, bottom * limit
         old_top, old_bottom = self.wheels
         self.hw.esc_top.set_throttle(top)
         self.hw.esc_bottom.set_throttle(bottom)

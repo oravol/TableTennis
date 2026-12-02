@@ -162,6 +162,13 @@ yokken), `pan_center` / `pan_spread` / `pan_placement`, `tilt_center` /
   ve ESC'ye bağlıdır, ölçülerek ayarlanmalı. Karışık modda ulaşılabilecek
   top sıklığını bu süre belirler.
 
+## Mekanik
+
+3D baskı parçaları, montaj görselleri, malzeme listesi ve BLDC seçimi
+`mechanical/` klasöründe (`mechanical/README.md`). Kısaca: BLDC olarak
+A2212 1000KV + 30A ESC, pan için 5:1 düz dişli, tilt için 40:1 kendinden
+kilitli sonsuz vida.
+
 ## Yol haritası
 
 - [ ] Mekanik değerlerin ölçülmesi: `steps_per_degree` (pan/tilt), açı sınırları, `spinup_seconds`

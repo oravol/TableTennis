@@ -1,5 +1,5 @@
 {
-  "_note": "Pin numaralari BCM. Mekanik degerler (adim/derece, aci sinirlari, spinup) taslaktir; olcup guncelle.",
+  "_note": "Pin numaralari BCM. '_' ile baslayan anahtarlar aciklamadir. spinup_seconds olculup guncellenmeli.",
   "esc": {
     "top": {
       "pin": 18
@@ -29,18 +29,22 @@
     "steps_per_degree": 44.44,
     "steps_per_sec": 1500,
     "min_deg": -30.0,
-    "max_deg": 30.0
+    "max_deg": 30.0,
+    "_mekanik": "NEMA17 200 adim x 1/16 mikroadim, 15:75 disli (5:1)"
   },
   "tilt": {
-    "steps_per_degree": 44.44,
-    "steps_per_sec": 1000,
+    "steps_per_degree": 355.56,
+    "steps_per_sec": 4000,
     "min_deg": -10.0,
-    "max_deg": 25.0
+    "max_deg": 25.0,
+    "_mekanik": "NEMA17 200 adim x 1/16 mikroadim, 40:1 sonsuz vida (kendinden kilitli)"
   },
   "wheels": {
     "max_spin_ratio": 0.6,
     "spinup_seconds": 1.5,
-    "settle_threshold": 0.05
+    "settle_threshold": 0.05,
+    "max_throttle": 0.7,
+    "_mekanik": "A2212 1000KV + 56 mm teker; 12 V'ta tam gaz ~30+ m/s. max_throttle ile sinirli."
   },
   "ball_sensor": {
     "enabled": false,
